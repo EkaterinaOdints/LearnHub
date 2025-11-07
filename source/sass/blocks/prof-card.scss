@@ -1,0 +1,209 @@
+.prof-card {
+  z-index: -2;
+
+  display: grid;
+  grid-template-columns: 302px 124px;
+  row-gap: 12px;
+  column-gap: 20px;
+
+  width: 488px;
+  min-height: 281px;
+  padding: 26px 20px 15px;
+  border: 1px solid #e3e3e3;
+  border-radius: 20px;
+
+  font-size: 15px;
+  line-height: 23px;
+  color: #000000;
+
+  background-color: #f8f7fc;
+
+  &__description {
+    display: grid;
+    grid-row: 1;
+    grid-template-columns: auto 1fr;
+    column-gap: 20px;
+    align-items: center;
+  }
+
+  &__title {
+    grid-column: 1;
+    grid-row: 1;
+
+    margin: 0;
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+  }
+
+  &__rating {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+  }
+
+  &__stars {
+    display: flex;
+    gap: 3px;
+  }
+
+  &__text {
+    grid-column: span 2;
+    max-width: 288px;
+    margin: 0;
+    color: #6f6e6e;
+  }
+
+  &__summary {
+    display: flex;
+    grid-row: 1;
+    flex-direction: column;
+    gap: 2px;
+
+    font-weight: 600;
+  }
+
+  &__companies {
+    opacity: 0.45;
+  }
+
+  &__scheme {
+    grid-column: span 2;
+  }
+
+  &__company-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+  }
+
+  &__company-bar {
+    position: relative;
+    height: 18px;
+    border-radius: 5px 0 0 5px;
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      z-index: -1;
+      bottom: 0;
+      left: 0;
+
+      display: block;
+
+      height: 100%;
+      border-radius: 5px;
+    }
+  }
+
+  &__company-item {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    height: 24px;
+
+    .skillbox {
+      background-color: #323be1;
+
+      &::before {
+        width: 186px;
+        background-color: #dfe1ff;
+      }
+    }
+
+    .skillfactory {
+      background-color: #5eb058;
+
+      &::before {
+        width: 273px;
+        background-color: #d3edd4;
+      }
+    }
+
+    .geek-brains {
+      background-color: #222222;
+
+      &::before {
+        width: 347px;
+        background-color: #e7e7e7;
+      }
+    }
+
+    .netology {
+      background-color: #eb236b;
+
+      &::before {
+        width: 276px;
+        background-color: #ffcfe0;
+      }
+    }
+
+    .skypro {
+      background-color: #54bff9;
+
+      &::before {
+        width: 302px;
+        background-color: #cdedff;
+      }
+    }
+
+    &__company-icon {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  @include vp-1439 {
+    width: 478px;
+    padding: 20px 15px 15px;
+    font-size: 14px;
+    line-height: 22px;
+
+    &__title {
+      font-size: 18px;
+      line-height: 26px;
+    }
+  }
+
+  @include vp-1023 {
+    grid-template-columns: 276px 96px;
+    row-gap: 4px;
+    column-gap: 10px;
+
+    width: 412px;
+    min-height: 233px;
+    padding: 15px 13px 15px;
+
+    font-size: 10px;
+    line-height: 18px;
+
+    &__title {
+      font-size: 18px;
+      line-height: 26px;
+    }
+
+    &__company-list {
+      gap: 2px;
+    }
+
+    &__company-item {
+      gap: 6px;
+    }
+
+    &__company-bar {
+      height: 14px;
+    }
+
+    &__company-icon {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}

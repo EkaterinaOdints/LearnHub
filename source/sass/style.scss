@@ -1,0 +1,40 @@
+// Vendor
+// ---------------------------------
+
+@import "vendor/normalize";
+// Swiper 8.4.7
+@import "vendor/swiper";
+
+// Global
+// ---------------------------------
+
+@import "variables";
+@import "mixins";
+@import "global/fonts";
+@import "global/reboot";
+@import "global/utils";
+@import "global/container";
+
+// Blocks
+// ---------------------------------
+
+@import "blocks/btn";
+@import "blocks/title";
+@import "blocks/btn-burger";
+@import "blocks/swiper-pagination";
+@import "blocks/header";
+@import "blocks/main-nav";
+@import "blocks/menu-nav";
+@import "blocks/submenu-nav";
+@import "blocks/intro";
+@import "blocks/prof-card";
+@import "blocks/categories";
+@import "blocks/categories-swiper";
+@import "blocks/category-card";
+@import "blocks/about";
+@import "blocks/about-swiper";
+@import "blocks/about-banner";
+@import "blocks/about-banner-info";
+@import "blocks/about-banner-button";
+@import "blocks/footer";
+@import "blocks/additional-nav";

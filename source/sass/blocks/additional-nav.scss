@@ -1,0 +1,130 @@
+.additional-nav {
+  .container {
+    display: flex;
+    gap: 95px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+    max-width: 265px;
+  }
+
+  &__item--common {
+    margin-left: 48px;
+  }
+
+  &__list-title {
+    margin: 0;
+
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #fafafa;
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+  }
+
+  &__list-link {
+    display: block;
+    padding: 10px 0;
+    color: inherit;
+    transition: opacity $trans-default;
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  @include vp-1439 {
+    .container {
+      gap: 60px;
+      justify-content: center;
+    }
+
+    &__item--common {
+      margin-left: 0;
+    }
+
+    &__item {
+      gap: 30px;
+      max-width: 210px;
+    }
+
+    &__list-title {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  @include vp-1023 {
+    .container {
+      gap: 30px;
+    }
+
+    &__item {
+      gap: 15px;
+    }
+
+    &__list-title {
+      min-height: 44px;
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    &__list {
+      gap: 0;
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  @include vp-767 {
+    &__item {
+      display: none;
+    }
+
+    &__item--categories {
+      display: flex;
+    }
+
+    &__list-title {
+      min-height: auto;
+      font-size: 20px;
+      line-height: 28px;
+    }
+
+    &__list {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  @include vp-374 {
+    .container {
+      justify-content: flex-start;
+    }
+
+    &__item {
+      gap: 16px;
+    }
+
+    &__list {
+      gap: 8px;
+    }
+
+    &__list-link {
+      padding: 5px 0;
+    }
+  }
+}

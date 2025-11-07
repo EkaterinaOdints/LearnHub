@@ -1,0 +1,278 @@
+.category-card {
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  gap: 68px;
+
+  width: 414px;
+  min-height: 425px;
+  padding: 55px 10px 90px 25px;
+  border-radius: 56px;
+
+  background-color: $color-default-white;
+
+  transition: background-color $trans-default, color $trans-default,
+    transform $trans-default;
+
+  &__title-wrapper {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+  }
+
+  &__icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  &__title {
+    margin: 0 0 10px;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 33px;
+  }
+
+  &__list {
+    position: relative;
+
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 5px;
+    column-gap: 12px;
+
+    margin: 0;
+    padding: 0 5px 0;
+
+    font-size: 17px;
+    line-height: 25px;
+    list-style: none;
+
+    &::after {
+      content: "";
+
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      display: block;
+
+      width: 100%;
+      height: 100%;
+
+      box-shadow: inset 0 -40px 60px 0 $color-default-white;
+
+      transition: box-shadow $trans-default;
+    }
+  }
+
+  &__list-item {
+    display: flex;
+    column-gap: 12px;
+    align-items: center;
+  }
+
+  &__list-icon {
+    display: flex;
+    align-items: center;
+  }
+
+  &__list-icon svg {
+    color: #6b6b6b;
+    transition: color $trans-default;
+  }
+
+  @include vp-1024 {
+    &:hover {
+      color: $color-default-white;
+
+      .category-card__list-icon svg {
+        color: $color-default-white;
+      }
+    }
+
+    &--design {
+      &:hover {
+        background-color: #82b4ff;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #82b4ff;
+          }
+        }
+      }
+    }
+
+    &--programming {
+      &:hover {
+        background-color: #ff89ad;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #ff89ad;
+          }
+        }
+      }
+    }
+
+    &--management {
+      &:hover {
+        background-color: #ffccbd;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #ffccbd;
+          }
+        }
+      }
+    }
+
+    &--analytics {
+      &:hover {
+        background-color: #ff9ebb;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #ff9ebb;
+          }
+        }
+      }
+    }
+
+    &--marketing {
+      &:hover {
+        background-color: #ffb985;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #ffb985;
+          }
+        }
+      }
+    }
+
+    &--finance {
+      &:hover {
+        background-color: #6cb7f2;
+
+        .category-card__list {
+          &::after {
+            box-shadow: inset 0 -40px 60px 0 #6cb7f2;
+          }
+        }
+      }
+    }
+  }
+
+  @include vp-1023 {
+    color: $color-default-white;
+
+    .category-card__list-icon svg {
+      color: $color-default-white;
+    }
+
+    &--design {
+      background-color: #82b4ff;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #82b4ff;
+        }
+      }
+    }
+
+    &--programming {
+      background-color: #ff89ad;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #ff89ad;
+        }
+      }
+    }
+
+    &--management {
+      background-color: #ffccbd;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #ffccbd;
+        }
+      }
+    }
+
+    &--analytics {
+      background-color: #ff9ebb;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #ff9ebb;
+        }
+      }
+    }
+
+    &--marketing {
+      background-color: #ffb985;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #ffb985;
+        }
+      }
+    }
+
+    &--finance {
+      background-color: #6cb7f2;
+
+      .category-card__list {
+        &::after {
+          box-shadow: inset -70px -30px 40px 0 #6cb7f2;
+        }
+      }
+    }
+  }
+
+  @include vp-767 {
+    gap: 38px;
+
+    width: 280px;
+    min-height: 280px;
+    padding: 35px 10px 48px;
+    border-radius: 35px;
+
+    &__title-wrapper {
+      gap: 15px;
+    }
+
+    &__title {
+      margin: 0 0 5px;
+      font-size: 18px;
+      line-height: 26px;
+    }
+
+    &__icon {
+      margin-left: 10px;
+    }
+
+    &__icon object {
+      width: 40px;
+      height: 40px;
+    }
+
+    &__list {
+      row-gap: 2px;
+      padding: 0 2px 0;
+      font-size: 12px;
+      line-height: 20px;
+    }
+
+    &__list-item {
+      column-gap: 5px;
+    }
+
+    &__list-icon {
+      width: 10px;
+      height: 10px;
+    }
+  }
+}

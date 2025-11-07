@@ -1,0 +1,72 @@
+mixin about()
+  -
+    const aboutItems = [
+      {
+        id: "clients",
+        itemTitle: "300+ довольных пользователей",
+        itemText: "Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.",
+        buttonTitle: "Довольные пользователи",
+        buttonText: "Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете",
+        isChecked: true,
+      },
+      {
+        id: "courses",
+        itemTitle: "1000+ образовательных курсов",
+        itemText: "Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.",
+        buttonTitle: "Образовательные курсы",
+        buttonText: "Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете",
+        isChecked: false,
+      },
+      {
+        id: "mentors",
+        itemTitle: "300+ довольных пользователей",
+        itemText: "Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.",
+        buttonTitle: "Менторы из больших компаний",
+        buttonText: "Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете",
+        isChecked: false,
+      },
+    ]
+
+  section.about
+    .container
+      .about__wrapper
+        h2.about__title.title Агрегируем курсы по&nbsp;самым актуальным темам для новичков и&nbsp;практикующих специалистов.
+        .about__banner.about-banner(data-about-banner-block)
+          .about-swiper(data-about-swiper)
+            .about-swiper__wrapper.about-swiper-wrapper-js
+              each item in aboutItems
+                - const className = `about-swiper__slide about-swiper-slide-js about-banner__info about-banner-info ${item.isChecked && "is-active"}`
+                  div(class=className, data-about-banner=item.id)
+                    .about-banner-info__image
+                      - const srcsetWebpDesktop = `img/content/about/about-${item.id}-desktop.webp 1x, img/content/about/about-${item.id}-desktop@2x.webp 2x`
+                      - const srcsetPngDesktop = `img/content/about/about-${item.id}-desktop.png 1x, img/content/about/about-${item.id}-desktop@2x.png 2x`
+                      - const srcsetWebpMobile = `img/content/about/about-${item.id}-mobile.webp 1x, img/content/about/about-${item.id}-mobile@2x.webp 2x`
+                      - const srcPngMobile = `img/content/about/about-${item.id}-mobile.png`
+                      - const srcsetPngMobile = `img/content/about/about-${item.id}-mobile@2x.png 2x`
+                        picture
+                          source(media="(min-width: 768px)", srcset=srcsetWebpDesktop, type="image/webp", width="424", height="424")
+                          source(media="(min-width: 768px)", srcset=srcsetPngDesktop, type="image/png", width="424", height="424")
+                          source(srcset=srcsetWebpMobile, type="image/webp", width="280", height="280")
+                          img(src=srcPngMobile, srcset=srcsetPngMobile, alt="", width="280", height="280")
+                    .about-banner-info__text
+                      h3.about-banner-info__title #{item.itemTitle}
+                      p.about-banner-info__description!= item.itemText
+              .about-banner__button-list
+                each item in aboutItems
+                  - const className = item.isChecked ? "about-banner__button about-banner-button is-active" : "about-banner__button about-banner-button"
+                    div(class=className)
+                      label.about-banner-button__label(for=item.id)
+                      - const iconClassName = `icon-about-${item.id}`
+                        .about-banner-button__icon
+                          +icon(iconClassName, 24, 24)
+                      .about-banner-button__text-wrapper
+                        h3.about-banner-button__title #{item.buttonTitle}
+                        p.about-banner-button__description!= item.buttonText
+                      input.about-banner-button__input(type="radio", id=item.id, name="about", data-about-button=item.id, checked=item.isChecked)
+        .about-swiper__pagination.swiper-pagination
+          button.swiper-button.swiper-button-prev(type="button", data-about-swiper-button-prev)
+            span.visually-hidden Назад
+            +icon('angle', 7, 12)
+          button.swiper-button.swiper-button-next(type="button", data-about-swiper-button-next)
+            span.visually-hidden Вперёд
+            +icon('angle', 7, 12)

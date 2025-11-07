@@ -1,0 +1,56 @@
+.categories {
+  position: relative;
+  padding: 54px 0 84px;
+
+  &__background-image {
+    position: absolute;
+    z-index: -5;
+    top: -326px;
+    left: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 1429px;
+  }
+
+  &__background-image img {
+    width: 100vw;
+  }
+
+  &__title {
+    margin: 0 0 44px;
+  }
+
+  @include vp-1439 {
+    &__background-image {
+      top: 0;
+      height: 100%;
+    }
+
+    &__title {
+      text-align: center;
+    }
+  }
+
+  @include vp-1023 {
+    &__title {
+      margin: 0 0 38px;
+      text-align: start;
+    }
+  }
+
+  @include vp-767 {
+    padding: 63px 0 63px;
+
+    &__background-image {
+      top: -342px;
+    }
+
+    &__title {
+      margin: 0 0 12px;
+    }
+  }
+}

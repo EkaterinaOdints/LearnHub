@@ -1,0 +1,13 @@
+mixin intro()
+  section.intro
+    .container
+      .intro__text
+        h1.intro__text-title LearnHub&nbsp;&mdash; все для выбора новой профессии в&nbsp;одном месте
+        p.intro__text-description Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, личные консультации с&nbsp;наставником. После прохождения курса с&nbsp;наставником. После прохождения курса
+        +btn({text: "Сравнить курсы", href: "#", isExternal: "true"})
+          .btn__icon
+            +icon("icon-button", 18, 18)
+      .intro__banner
+        .intro__banner-image
+          +picture("content/intro", "intro-desktop", "png", 578, 646, "")
+        +prof-card().intro__banner-card

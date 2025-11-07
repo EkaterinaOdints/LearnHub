@@ -1,0 +1,69 @@
+.about-swiper {
+  &__wrapper {
+    display: flex;
+    gap: 50px;
+    width: 100%;
+    background-color: $color-default-white;
+  }
+
+  &__pagination {
+    margin-top: 10px;
+  }
+
+  @include vp-1023 {
+    position: relative;
+    z-index: 1;
+
+    overflow: hidden;
+
+    margin-right: -30px;
+    margin-left: -30px;
+    padding: 50px 0;
+
+    list-style: none;
+
+    &__wrapper {
+      position: relative;
+      z-index: 1;
+
+      flex-wrap: nowrap;
+      gap: 0;
+      align-items: stretch;
+
+      box-sizing: content-box;
+      width: 100%;
+      height: 100%;
+
+      transition-property: transform;
+    }
+
+    &__slide {
+      position: relative;
+
+      display: flex;
+      flex-shrink: 0;
+      justify-content: center;
+
+      transition-property: transform;
+    }
+  }
+
+  @include vp-767 {
+    margin-right: -20px;
+    margin-left: -20px;
+  }
+
+  @include vp-374 {
+    padding: 25px 0;
+
+    &__slide {
+      border: 1px solid #eeeeee;
+      transition: transform $trans-default;
+    }
+
+    &__slide.swiper-slide-next,
+    &__slide.swiper-slide-prev {
+      transform: translateY(12px);
+    }
+  }
+}

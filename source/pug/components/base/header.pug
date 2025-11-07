@@ -1,0 +1,318 @@
+mixin header(headerMods, currentUrl)
+  -
+    const headerLinks = [
+      {
+        href: "index.html",
+        text: "Главная"
+      },
+      {
+        href: "#",
+        text: "Курсы"
+      },
+      {
+        href: "#",
+        text: "Блог"
+      },
+    ]
+
+    const menuItems = [
+      {
+        title: "Дизайн",
+        links: [
+          {
+            text: "Web-дизайн",
+            href: "#"
+          },
+          {
+            text: "Дизайн интерьеров",
+            href: "#"
+          },
+          {
+            text: "3D-моделирование",
+            href: "#"
+          },
+          {
+            text: "Motion-дизайн",
+            href: "#"
+          },
+          {
+            text: "Графический дизайн",
+            href: "#"
+          },
+          {
+            text: "3D-анимация",
+            href: "#"
+          },
+          {
+            text: "UX/UI дизайн",
+            href: "#"
+          },
+          {
+            text: "ArchiCAD",
+            href: "#"
+          },
+          {
+            text: "Геймдизайн",
+            href: "#"
+          },
+          {
+            text: "Adobe After Effects",
+            href: "#"
+          },
+        ]
+      },
+      {
+        title: "Программирование",
+        links: [
+          {
+            text: "Web-разработка",
+            href: "#"
+          },
+          {
+            text: "DevOps",
+            href: "#"
+          },
+          {
+            text: "JavaScript-разработка",
+            href: "#"
+          },
+          {
+            text: "ReactJS",
+            href: "#"
+          },
+          {
+            text: "Мобильная разработка",
+            href: "#"
+          },
+          {
+            text: "GIT",
+            href: "#"
+          },
+          {
+            text: "Системное администрирование",
+            href: "#"
+          },
+          {
+            text: "Верстка на HTML/CSS",
+            href: "#"
+          },
+          {
+            text: "Unity",
+            href: "#"
+          },
+        ]
+      },
+      {
+        title: "Аналитика",
+        links: [
+          {
+            text: "Data Science",
+            href: "#"
+          },
+          {
+            text: "Продуктовая аналитика",
+            href: "#"
+          },
+          {
+            text: "Web-аналитика",
+            href: "#"
+          },
+          {
+            text: "Системная аналитика",
+            href: "#"
+          },
+          {
+            text: "Бизнес-аналитика",
+            href: "#"
+          },
+          {
+            text: "Аналитика на R",
+            href: "#"
+          },
+          {
+            text: "Работа с Excel и Google таблицами",
+            href: "#"
+          },
+          {
+            text: "Машинное обучение",
+            href: "#"
+          },
+          {
+            text: "Нейронные сети",
+            href: "#"
+          },
+        ]
+      },
+      {
+        title: "Менеджмент",
+        links: [
+          {
+            text: "Product-менеджмент",
+            href: "#"
+          },
+          {
+            text: "Личностный рост",
+            href: "#"
+          },
+          {
+            text: "Управление разработкой и IT",
+            href: "#"
+          },
+          {
+            text: "AGile",
+            href: "#"
+          },
+          {
+            text: "Бренд-менеджмент",
+            href: "#"
+          },
+          {
+            text: "Запуск стартапов",
+            href: "#"
+          },
+          {
+            text: "Финансовая аналитика",
+            href: "#"
+          },
+          {
+            text: "Бухгалтерия",
+            href: "#"
+          },
+          {
+            text: "Управление в SMM",
+            href: "#"
+          },
+          {
+            text: "IT-рекрутмент",
+            href: "#"
+          },
+        ]
+      },
+      {
+        title: "Маркетинг",
+        links: [
+          {
+            text: "Web-аналитика",
+            href: "#"
+          },
+          {
+            text: "SMM-продвижение",
+            href: "#"
+          },
+          {
+            text: "Интернет-маркетинг",
+            href: "#"
+          },
+          {
+            text: "PR-менеджмент",
+            href: "#"
+          },
+          {
+            text: "SEO-продвижение",
+            href: "#"
+          },
+          {
+            text: "Копирайтинг",
+            href: "#"
+          },
+          {
+            text: "Контент-маркетинг",
+            href: "#"
+          },
+          {
+            text: "SERM и репутация",
+            href: "#"
+          },
+          {
+            text: "Маркетинговая аналитика",
+            href: "#"
+          },
+          {
+            text: "Google Ads",
+            href: "#"
+          },
+        ]
+      },
+      {
+        title: "Финансы",
+        links: [
+          {
+            text: "Web-аналитика",
+            href: "#"
+          },
+          {
+            text: "SMM-продвижение",
+            href: "#"
+          },
+          {
+            text: "Интернет-маркетинг",
+            href: "#"
+          },
+          {
+            text: "PR-менеджмент",
+            href: "#"
+          },
+          {
+            text: "SEO-продвижение",
+            href: "#"
+          },
+          {
+            text: "Копирайтинг",
+            href: "#"
+          },
+          {
+            text: "Контент-маркетинг",
+            href: "#"
+          },
+          {
+            text: "SERM и репутация",
+            href: "#"
+          },
+          {
+            text: "Маркетинговая аналитика",
+            href: "#"
+          },
+          {
+            text: "Google Ads",
+            href: "#"
+          },
+        ]
+      },
+    ]
+
+  mixin logo
+    picture
+      source(media="(min-width: 768px)", srcset="img/svg/logo/logo-desktop-accent.svg", type="image/svg+xml", width="146", height="39")
+      img(src="img/svg/logo/logo-mobile-accent.svg", alt="Логотип LearnHub", width="36", height="36")
+
+  header.header(class=headerMods, data-header)
+    .header__wrapper
+      .container
+        if(currentUrl === "index.html")
+          span.header__logo
+            +logo
+        else
+          a.header__logo(href="index.html", aria-label="Переход на главную")
+            +logo
+        nav.main-nav
+          ul.main-nav__list
+            each link in headerLinks
+              - const activeState = currentUrl === link.href
+              li.main-nav__item
+                if(activeState)
+                  span.main-nav__link.is-active= link.text
+                else
+                  a.main-nav__link(href=link.href)= link.text
+    nav.menu-nav(data-menu)
+      .container
+        button.menu-nav__toggle.btn-burger(data-menu-button, type="button", aria-label="Переключатель отображения меню", aria-pressed="false")
+          +icon("burger-menu", 22, 12)
+        .menu-nav__wrapper
+          ul.menu-nav__list
+            each item in menuItems
+              li.submenu-nav(data-dropdown)
+                span.submenu-nav__title(data-dropdown-title)= item.title
+                ul.submenu-nav__list
+                  each link in item.links
+                    li
+                      a.submenu-nav__link(href=link.href)= link.text

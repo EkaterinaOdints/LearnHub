@@ -1,0 +1,67 @@
+extends ../components/base/layout
+
+block variables
+  - const title = "UI-kit"
+
+block main
+  style
+    include ../../sass/inline/uikit.css
+    include ../../sass/inline/prism.css
+
+  main
+    .uikit
+      //----------------------- Разделы с компонентами
+      .uikit__sections(data-scroll-lock-fill-gap)
+        label(for="section-burger")
+          span Разделы&nbsp;компонентов
+        input.visually-hidden(type="checkbox", checked, id="section-burger")
+        div
+          ul
+            li
+              a(href="#buttons") Кнопки
+            li
+              a(href="#forms") Элементы форм
+
+      //----------------------------------------------
+      .container
+        a.uikit__header-link(href="sitemap.html")
+          img(src="../../img/svg/logo/logo-desktop-accent.svg", width="300", alt="Логотип проекта")
+        h1.uikit__h1 Компоненты, используемые на проекте
+
+        section.uikit__section
+          h2.uikit__h2 Название компонента или группы компонентов
+          p.uikit__text Информация о компоненте (подсказки \ предупреждение \ важная информация)
+          .uikit__component
+            p.uikit__text  Класс компонента \ модификаторы
+            pre
+              |
+              code(class="language-pug").
+                p Пример кода
+
+        //- Кнопки
+        section.uikit__section(id="buttons")
+          h2.uikit__h2 Кнопки
+          .uikit__component
+            p.uikit__text.uikit__text--class .btn \ default \ button
+            +btn({text: "Кнопка"})
+            pre
+              |
+              code(class="language-pug").
+                +btn({text: "Текст", href: "#"})
+          .uikit__component
+            p.uikit__text.uikit__text--class .btn \ .btn--red \ link
+            +btn({text: "Текст", href: "#", isExternal: true}).btn--red(aria-label="Просто ссылка")
+            pre
+              |
+              code(class="language-pug").
+                +btn({text: "Текст", href: "#", isExternal: true})(aria-label="Просто ссылка").btn--red
+          .uikit__component
+            p.uikit__text.uikit__text--class .btn \ disabled \ button
+            +btn({text: "Текст"})(disabled)
+            pre
+              |
+              code(class="language-pug").
+                +btn({text: "Текст"})(disabled)
+
+  script
+    include ../../js/inline/ui-kit.js

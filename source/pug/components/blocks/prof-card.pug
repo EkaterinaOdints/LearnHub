@@ -1,0 +1,81 @@
+mixin prof-card()
+  -
+    const profession = {
+      name: "UX/UI designer",
+      rating: 5,
+      description: "UX/UI-дизайнер&nbsp;&mdash; одна из&nbsp;самых востребованных профессий 2020 года",
+      salary: "120 000 рублей",
+      companiesAmount: "1 561 компания",
+      companiesList: [
+        {
+          name: "Skillbox",
+          iconName: "logo-skillbox",
+          mainColor: "#323be1",
+          additionalColor: "#dfe1ff",
+          width: 186,
+          coloredWidth: 107,
+          className: "skillbox",
+        },
+        {
+          name: "SkillFactory",
+          iconName: "logo-skillfactory",
+          mainColor: "#5caf56",
+          additionalColor: "#d3edd4",
+          width: 273,
+          coloredWidth: 192,
+          className: "skillfactory",
+        },
+        {
+          name: "GeekBrains",
+          iconName: "logo-geekbrains",
+          mainColor: "#222222",
+          additionalColor: "#e7e7e7",
+          width: 347,
+          coloredWidth: 146,
+          className: "geek-brains",
+        },
+        {
+          name: "Netology",
+          iconName: "logo-netology",
+          mainColor: "#eb236b",
+          additionalColor: "#ffcfe0",
+          width: 276,
+          coloredWidth: 208,
+          className: "netology",
+        },
+        {
+          name: "Skypro",
+          iconName: "logo-skypro",
+          mainColor: "#54bff9",
+          additionalColor: "#cdedff",
+          width: 302,
+          coloredWidth: 135,
+          className: "skypro",
+        },
+      ],
+    };
+
+  .prof-card&attributes(attributes)
+    .prof-card__description
+      h2.prof-card__title!= profession.name
+      p.prof-card__rating
+        span.prof-card__stars
+          - const starArray = Array(profession.rating);
+          each star in starArray
+            +icon("star", 14, 14)
+      span.visually-hidden Рейтинг #{profession.rating}
+      p.prof-card__text!= profession.description
+    .prof-card__summary
+      span.prof-card__salary= profession.salary
+      span.prof-card__companies= profession.companiesAmount
+    .prof-card__scheme
+      ul.prof-card__company-list
+        each item in profession.companiesList
+          -  const className = `prof-card__company-bar ${item.className}`
+          -  const companyRating = Math.round(item.coloredWidth / item.width * 100)
+          -  const width = `width: ${item.coloredWidth}px`
+          li.prof-card__company-item
+            .prof-card__company-icon
+              +img("content/companies", item.iconName, "png", 24, 24, item.name)
+            div(class=className, style=width)
+              span.visually-hidden Рейтинг #{companyRating}%

@@ -1,0 +1,37 @@
+.btn {
+  cursor: pointer;
+
+  display: inline-flex;
+
+  padding: 17px 46px 17px 60px;
+  border: none;
+  border-radius: 20px;
+
+  font-size: 16px;
+  line-height: 22px;
+  color: $color-default-white;
+
+  background-color: $color-accent-main;
+
+  transition: box-shadow $trans-default;
+
+  &:disabled,
+  &.disabled {
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  &:hover {
+    box-shadow: 0 20px 40px -10px rgba(217, 141, 69, 0.6);
+  }
+
+  @include vp-1439 {
+    padding: 11px 46px 11px 60px;
+  }
+
+  @include vp-1023 {
+    padding: 11px 16px 11px 30px;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}

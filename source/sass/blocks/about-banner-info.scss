@@ -1,0 +1,81 @@
+.about-banner-info {
+  &__image {
+    width: 424px;
+    height: 424px;
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    max-width: 396px;
+    margin-left: 23px;
+  }
+
+  &__title {
+    margin: 0;
+
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 38px;
+    color: $color-accent-main;
+  }
+
+  &__description {
+    margin: 0;
+  }
+
+  @include vp-1439 {
+    &__image {
+      width: 400px;
+      height: 400px;
+    }
+
+    &__title {
+      font-size: 28px;
+      line-height: 36px;
+    }
+  }
+
+  @include vp-1023 {
+    cursor: pointer;
+    justify-content: space-between;
+    padding: 40px 25px;
+
+    &__text {
+      margin-left: 0;
+    }
+
+    &__title {
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+
+  @include vp-767 {
+    padding: 0;
+    padding-bottom: 40px;
+
+    &__title {
+      font-size: 18px;
+      line-height: 26px;
+    }
+
+    &__image {
+      width: 280px;
+      height: 280px;
+    }
+
+    &__text {
+      gap: 9px;
+      max-width: none;
+      padding: 0 21px;
+    }
+
+    &__description {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+}

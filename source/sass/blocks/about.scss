@@ -1,0 +1,52 @@
+.about {
+  padding: 106px 0 123px;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+
+    width: 100%;
+    padding: 81px 108px 94px 65px;
+    border-radius: 72px;
+
+    background-color: $color-default-white;
+  }
+
+  &__title {
+    max-width: 1000px;
+    margin: 0;
+    text-align: center;
+  }
+
+  @include vp-1439 {
+    padding: 54px 0 60px;
+
+    &__wrapper {
+      padding: 40px 50px;
+    }
+  }
+
+  @include vp-1023 {
+    &__title {
+      max-width: none;
+    }
+
+    &__wrapper {
+      display: block;
+      padding: 0;
+      border-radius: 0;
+      background-color: transparent;
+    }
+  }
+
+  @include vp-374 {
+    padding: 33px 0 54px;
+
+    &__title {
+      margin: 0 0 10px;
+      text-align: start;
+    }
+  }
+}

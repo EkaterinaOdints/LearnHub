@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <title>LearnHub</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="LearnHub - все для выбора новой профессии в одном месте">
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+    <link rel="shortcut icon" href="/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="preload" href="fonts/inter-400.woff2" as="font" crossorigin="anonymous">
+    <link rel="preload" href="fonts/inter-500.woff2" as="font" crossorigin="anonymous">
+    <link rel="preload" href="fonts/inter-600.woff2" as="font" crossorigin="anonymous">
+    <link rel="preload" href="fonts/inter-700.woff2" as="font" crossorigin="anonymous">
+    <link rel="preload" href="fonts/inter-800.woff2" as="font" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.min.css">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header" data-header>
+        <div class="header__wrapper">
+          <div class="container"><span class="header__logo">
+              <picture>
+                <source media="(min-width: 768px)" srcset="img/svg/logo/logo-desktop-accent.svg" type="image/svg+xml" width="146" height="39"><img src="img/svg/logo/logo-mobile-accent.svg" alt="Логотип LearnHub" width="36" height="36">
+              </picture></span>
+            <nav class="main-nav">
+              <ul class="main-nav__list">
+                <li class="main-nav__item"><span class="main-nav__link is-active">Главная</span>
+                </li>
+                <li class="main-nav__item"><a class="main-nav__link" href="#">Курсы</a>
+                </li>
+                <li class="main-nav__item"><a class="main-nav__link" href="#">Блог</a>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+        <nav class="menu-nav" data-menu>
+          <div class="container">
+            <button class="menu-nav__toggle btn-burger" data-menu-button type="button" aria-label="Переключатель отображения меню" aria-pressed="false">
+              <svg width="22" height="12" aria-hidden="true">
+                <use xlink:href="img/sprite.svg#burger-menu"></use>
+              </svg>
+            </button>
+            <div class="menu-nav__wrapper">
+              <ul class="menu-nav__list">
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Дизайн</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Web-дизайн</a></li>
+                    <li><a class="submenu-nav__link" href="#">Дизайн интерьеров</a></li>
+                    <li><a class="submenu-nav__link" href="#">3D-моделирование</a></li>
+                    <li><a class="submenu-nav__link" href="#">Motion-дизайн</a></li>
+                    <li><a class="submenu-nav__link" href="#">Графический дизайн</a></li>
+                    <li><a class="submenu-nav__link" href="#">3D-анимация</a></li>
+                    <li><a class="submenu-nav__link" href="#">UX/UI дизайн</a></li>
+                    <li><a class="submenu-nav__link" href="#">ArchiCAD</a></li>
+                    <li><a class="submenu-nav__link" href="#">Геймдизайн</a></li>
+                    <li><a class="submenu-nav__link" href="#">Adobe After Effects</a></li>
+                  </ul>
+                </li>
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Программирование</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Web-разработка</a></li>
+                    <li><a class="submenu-nav__link" href="#">DevOps</a></li>
+                    <li><a class="submenu-nav__link" href="#">JavaScript-разработка</a></li>
+                    <li><a class="submenu-nav__link" href="#">ReactJS</a></li>
+                    <li><a class="submenu-nav__link" href="#">Мобильная разработка</a></li>
+                    <li><a class="submenu-nav__link" href="#">GIT</a></li>
+                    <li><a class="submenu-nav__link" href="#">Системное администрирование</a></li>
+                    <li><a class="submenu-nav__link" href="#">Верстка на HTML/CSS</a></li>
+                    <li><a class="submenu-nav__link" href="#">Unity</a></li>
+                  </ul>
+                </li>
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Аналитика</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Data Science</a></li>
+                    <li><a class="submenu-nav__link" href="#">Продуктовая аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Web-аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Системная аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Бизнес-аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Аналитика на R</a></li>
+                    <li><a class="submenu-nav__link" href="#">Работа с Excel и Google таблицами</a></li>
+                    <li><a class="submenu-nav__link" href="#">Машинное обучение</a></li>
+                    <li><a class="submenu-nav__link" href="#">Нейронные сети</a></li>
+                  </ul>
+                </li>
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Менеджмент</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Product-менеджмент</a></li>
+                    <li><a class="submenu-nav__link" href="#">Личностный рост</a></li>
+                    <li><a class="submenu-nav__link" href="#">Управление разработкой и IT</a></li>
+                    <li><a class="submenu-nav__link" href="#">AGile</a></li>
+                    <li><a class="submenu-nav__link" href="#">Бренд-менеджмент</a></li>
+                    <li><a class="submenu-nav__link" href="#">Запуск стартапов</a></li>
+                    <li><a class="submenu-nav__link" href="#">Финансовая аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Бухгалтерия</a></li>
+                    <li><a class="submenu-nav__link" href="#">Управление в SMM</a></li>
+                    <li><a class="submenu-nav__link" href="#">IT-рекрутмент</a></li>
+                  </ul>
+                </li>
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Маркетинг</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Web-аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">SMM-продвижение</a></li>
+                    <li><a class="submenu-nav__link" href="#">Интернет-маркетинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">PR-менеджмент</a></li>
+                    <li><a class="submenu-nav__link" href="#">SEO-продвижение</a></li>
+                    <li><a class="submenu-nav__link" href="#">Копирайтинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">Контент-маркетинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">SERM и репутация</a></li>
+                    <li><a class="submenu-nav__link" href="#">Маркетинговая аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Google Ads</a></li>
+                  </ul>
+                </li>
+                <li class="submenu-nav" data-dropdown><span class="submenu-nav__title" data-dropdown-title>Финансы</span>
+                  <ul class="submenu-nav__list">
+                    <li><a class="submenu-nav__link" href="#">Web-аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">SMM-продвижение</a></li>
+                    <li><a class="submenu-nav__link" href="#">Интернет-маркетинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">PR-менеджмент</a></li>
+                    <li><a class="submenu-nav__link" href="#">SEO-продвижение</a></li>
+                    <li><a class="submenu-nav__link" href="#">Копирайтинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">Контент-маркетинг</a></li>
+                    <li><a class="submenu-nav__link" href="#">SERM и репутация</a></li>
+                    <li><a class="submenu-nav__link" href="#">Маркетинговая аналитика</a></li>
+                    <li><a class="submenu-nav__link" href="#">Google Ads</a></li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+      <main>
+        <section class="intro">
+          <div class="container">
+            <div class="intro__text">
+              <h1 class="intro__text-title">LearnHub&nbsp;&mdash; все для выбора новой профессии в&nbsp;одном месте</h1>
+              <p class="intro__text-description">Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, личные консультации с&nbsp;наставником. После прохождения курса с&nbsp;наставником. После прохождения курса</p>
+              <a class="btn" href="#" target="_blank" rel="nofollow noopener noreferrer">Сравнить курсы
+                <div class="btn__icon">
+                  <svg width="18" height="18" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#icon-button"></use>
+                  </svg>
+                </div>
+              </a>
+            </div>
+            <div class="intro__banner">
+              <div class="intro__banner-image">
+                <picture>
+                  <source type="image/webp" srcset="img/content/intro/intro-desktop.webp, img/content/intro/intro-desktop@2x.webp 2x"><img src="img/content/intro/intro-desktop.png" srcset="img/content/intro/intro-desktop@2x.png 2x" width="578" height="646" alt="">
+                </picture>
+              </div>
+              <div class="prof-card intro__banner-card">
+                <div class="prof-card__description">
+                  <h2 class="prof-card__title">UX/UI designer</h2>
+                  <p class="prof-card__rating"><span class="prof-card__stars">
+                      <svg width="14" height="14" aria-hidden="true">
+                        <use xlink:href="img/sprite.svg#star"></use>
+                      </svg>
+                      <svg width="14" height="14" aria-hidden="true">
+                        <use xlink:href="img/sprite.svg#star"></use>
+                      </svg>
+                      <svg width="14" height="14" aria-hidden="true">
+                        <use xlink:href="img/sprite.svg#star"></use>
+                      </svg>
+                      <svg width="14" height="14" aria-hidden="true">
+                        <use xlink:href="img/sprite.svg#star"></use>
+                      </svg>
+                      <svg width="14" height="14" aria-hidden="true">
+                        <use xlink:href="img/sprite.svg#star"></use>
+                      </svg></span></p><span class="visually-hidden">Рейтинг 5</span>
+                  <p class="prof-card__text">UX/UI-дизайнер&nbsp;&mdash; одна из&nbsp;самых востребованных профессий 2020 года</p>
+                </div>
+                <div class="prof-card__summary"><span class="prof-card__salary">120 000 рублей</span><span class="prof-card__companies">1 561 компания</span></div>
+                <div class="prof-card__scheme">
+                  <ul class="prof-card__company-list">
+                    <li class="prof-card__company-item">
+                      <div class="prof-card__company-icon"><img src="img/content/companies/logo-skillbox.png" srcset="img/content/companies/logo-skillbox@2x.png 2x" width="24" height="24" alt="Skillbox">
+                      </div>
+                      <div class="prof-card__company-bar skillbox" style="width: 107px"><span class="visually-hidden">Рейтинг 58%</span></div>
+                    </li>
+                    <li class="prof-card__company-item">
+                      <div class="prof-card__company-icon"><img src="img/content/companies/logo-skillfactory.png" srcset="img/content/companies/logo-skillfactory@2x.png 2x" width="24" height="24" alt="SkillFactory">
+                      </div>
+                      <div class="prof-card__company-bar skillfactory" style="width: 192px"><span class="visually-hidden">Рейтинг 70%</span></div>
+                    </li>
+                    <li class="prof-card__company-item">
+                      <div class="prof-card__company-icon"><img src="img/content/companies/logo-geekbrains.png" srcset="img/content/companies/logo-geekbrains@2x.png 2x" width="24" height="24" alt="GeekBrains">
+                      </div>
+                      <div class="prof-card__company-bar geek-brains" style="width: 146px"><span class="visually-hidden">Рейтинг 42%</span></div>
+                    </li>
+                    <li class="prof-card__company-item">
+                      <div class="prof-card__company-icon"><img src="img/content/companies/logo-netology.png" srcset="img/content/companies/logo-netology@2x.png 2x" width="24" height="24" alt="Netology">
+                      </div>
+                      <div class="prof-card__company-bar netology" style="width: 208px"><span class="visually-hidden">Рейтинг 75%</span></div>
+                    </li>
+                    <li class="prof-card__company-item">
+                      <div class="prof-card__company-icon"><img src="img/content/companies/logo-skypro.png" srcset="img/content/companies/logo-skypro@2x.png 2x" width="24" height="24" alt="Skypro">
+                      </div>
+                      <div class="prof-card__company-bar skypro" style="width: 135px"><span class="visually-hidden">Рейтинг 45%</span></div>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="categories">
+          <div class="categories__background-image">
+            <picture>
+              <source media="(min-width: 768px)" srcset="img/background/gradient-desktop.webp 1x, img/background/gradient-desktop@2x.webp  2x" type="image/webp" width="1920" height="1426">
+              <source media="(min-width: 768px)" srcset="img/background/gradient-desktop.png 1x, img/background/gradient-desktop@2x.png 2x" type="image/png" width="1920" height="1426">
+              <source srcset="img/background/gradient-mobile.webp 1x, img/background/gradient-mobile@2x.webp 2x" type="image/webp" width="320" height="569"><img src="img/background/gradient-mobile.png" srcset="img/background/gradient-mobile@2x.png 2x" alt="" width="320" height="569">
+            </picture>
+          </div>
+          <div class="container">
+            <h2 class="categories__title title">Выберите направление</h2>
+            <div class="categories__wrapper">
+              <div class="categories-swiper" data-categories-swiper>
+                <div class="categories-swiper__wrapper categories-swiper-wrapper-js">
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--design">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-design"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Дизайн</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Web-дизайн</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Дизайн интерьеров</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">3D-моделирование</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Motion-дизайн</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Графический дизайн</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">3D-анимация</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">UX/UI дизайн</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">ArchiCAD</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Геймдизайн</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Adobe After Effects</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--programming">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-programming"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Программирование</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Web-разработка</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">DevOps</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">JavaScript-разработка</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">ReactJS</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Мобильная разработка</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">GIT</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Системное администрирование</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Верстка на HTML/CSS</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Unity</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--management">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-management"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Менеджмент</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Product-менеджмент</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Личностный рост</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Управление разработкой и IT</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">AGile</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Бренд-менеджмент</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Запуск стартапов</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Финансовая аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Бухгалтерия</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Управление в SMM</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">IT-рекрутмент</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--analytics">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-analytics"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Аналитика</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Data Science</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Продуктовая аналитика</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Web-аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Системная аналитика</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Бизнес-аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Аналитика на R</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Работа с Excel и Google таблицами</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Машинное обучение</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Нейронные сети</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--marketing">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-marketing"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Маркетинг</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Web-аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">SMM-продвижение</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Интернет-маркетинг</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">PR-менеджмент</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">SEO-продвижение</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Копирайтинг</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Контент-маркетинг</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">SERM и репутация</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Маркетинговая аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Google Ads</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div class="categories-swiper__slide categories-swiper-slide-js category-card category-card--finance">
+                    <div class="category-card__title-wrapper">
+                      <div class="category-card__icon">
+                        <svg width="60" height="60" aria-hidden="true">
+                          <use xlink:href="img/sprite.svg#icon-finance"></use>
+                        </svg>
+                      </div>
+                      <h3 class="category-card__title">Финансы</h3>
+                    </div>
+                    <ul class="category-card__list">
+                      <li class="category-card__list-item"><span class="category-card__list-text">Web-аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">SMM-продвижение</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Интернет-маркетинг</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">PR-менеджмент</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">SEO-продвижение</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Копирайтинг</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Контент-маркетинг</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">SERM и репутация</span>
+                      </li>
+                      <li class="category-card__list-item"><span class="category-card__list-text">Маркетинговая аналитика</span><span class="category-card__list-icon">
+                          <svg width="15" height="15" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#list-star"></use>
+                          </svg></span><span class="category-card__list-text">Google Ads</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="categories-swiper__pagination swiper-pagination">
+              <button class="swiper-button swiper-button-prev" type="button" data-categories-swiper-button-prev><span class="visually-hidden">Назад</span>
+                <svg width="7" height="12" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#angle"></use>
+                </svg>
+              </button>
+              <button class="swiper-button swiper-button-next" type="button" data-categories-swiper-button-next><span class="visually-hidden">Вперёд</span>
+                <svg width="7" height="12" aria-hidden="true">
+                  <use xlink:href="img/sprite.svg#angle"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </section>
+        <section class="about">
+          <div class="container">
+            <div class="about__wrapper">
+              <h2 class="about__title title">Агрегируем курсы по&nbsp;самым актуальным темам для новичков и&nbsp;практикующих специалистов.</h2>
+              <div class="about__banner about-banner" data-about-banner-block>
+                <div class="about-swiper" data-about-swiper>
+                  <div class="about-swiper__wrapper about-swiper-wrapper-js">
+                    <div class="about-swiper__slide about-swiper-slide-js about-banner__info about-banner-info is-active" data-about-banner="clients">
+                      <div class="about-banner-info__image">
+                        <picture>
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-clients-desktop.webp 1x, img/content/about/about-clients-desktop@2x.webp 2x" type="image/webp" width="424" height="424">
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-clients-desktop.png 1x, img/content/about/about-clients-desktop@2x.png 2x" type="image/png" width="424" height="424">
+                          <source srcset="img/content/about/about-clients-mobile.webp 1x, img/content/about/about-clients-mobile@2x.webp 2x" type="image/webp" width="280" height="280"><img src="img/content/about/about-clients-mobile.png" srcset="img/content/about/about-clients-mobile@2x.png 2x" alt="" width="280" height="280">
+                        </picture>
+                      </div>
+                      <div class="about-banner-info__text">
+                        <h3 class="about-banner-info__title">300+ довольных пользователей</h3>
+                        <p class="about-banner-info__description">Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.</p>
+                      </div>
+                    </div>
+                    <div class="about-swiper__slide about-swiper-slide-js about-banner__info about-banner-info false" data-about-banner="courses">
+                      <div class="about-banner-info__image">
+                        <picture>
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-courses-desktop.webp 1x, img/content/about/about-courses-desktop@2x.webp 2x" type="image/webp" width="424" height="424">
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-courses-desktop.png 1x, img/content/about/about-courses-desktop@2x.png 2x" type="image/png" width="424" height="424">
+                          <source srcset="img/content/about/about-courses-mobile.webp 1x, img/content/about/about-courses-mobile@2x.webp 2x" type="image/webp" width="280" height="280"><img src="img/content/about/about-courses-mobile.png" srcset="img/content/about/about-courses-mobile@2x.png 2x" alt="" width="280" height="280">
+                        </picture>
+                      </div>
+                      <div class="about-banner-info__text">
+                        <h3 class="about-banner-info__title">1000+ образовательных курсов</h3>
+                        <p class="about-banner-info__description">Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.</p>
+                      </div>
+                    </div>
+                    <div class="about-swiper__slide about-swiper-slide-js about-banner__info about-banner-info false" data-about-banner="mentors">
+                      <div class="about-banner-info__image">
+                        <picture>
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-mentors-desktop.webp 1x, img/content/about/about-mentors-desktop@2x.webp 2x" type="image/webp" width="424" height="424">
+                          <source media="(min-width: 768px)" srcset="img/content/about/about-mentors-desktop.png 1x, img/content/about/about-mentors-desktop@2x.png 2x" type="image/png" width="424" height="424">
+                          <source srcset="img/content/about/about-mentors-mobile.webp 1x, img/content/about/about-mentors-mobile@2x.webp 2x" type="image/webp" width="280" height="280"><img src="img/content/about/about-mentors-mobile.png" srcset="img/content/about/about-mentors-mobile@2x.png 2x" alt="" width="280" height="280">
+                        </picture>
+                      </div>
+                      <div class="about-banner-info__text">
+                        <h3 class="about-banner-info__title">300+ довольных пользователей</h3>
+                        <p class="about-banner-info__description">Дополнительно в&nbsp;этом методе есть кнопка &laquo;Объединить по&nbsp;строкам&raquo;. С&nbsp;помощью неё можно объединить ячейки выбранного диапазона построчно.</p>
+                      </div>
+                    </div>
+                    <div class="about-banner__button-list">
+                      <div class="about-banner__button about-banner-button is-active">
+                        <label class="about-banner-button__label" for="clients"></label>
+                        <div class="about-banner-button__icon">
+                          <svg width="24" height="24" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#icon-about-clients"></use>
+                          </svg>
+                        </div>
+                        <div class="about-banner-button__text-wrapper">
+                          <h3 class="about-banner-button__title">Довольные пользователи</h3>
+                          <p class="about-banner-button__description">Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете</p>
+                        </div>
+                        <input class="about-banner-button__input" type="radio" id="clients" name="about" data-about-button="clients" checked>
+                      </div>
+                      <div class="about-banner__button about-banner-button">
+                        <label class="about-banner-button__label" for="courses"></label>
+                        <div class="about-banner-button__icon">
+                          <svg width="24" height="24" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#icon-about-courses"></use>
+                          </svg>
+                        </div>
+                        <div class="about-banner-button__text-wrapper">
+                          <h3 class="about-banner-button__title">Образовательные курсы</h3>
+                          <p class="about-banner-button__description">Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете</p>
+                        </div>
+                        <input class="about-banner-button__input" type="radio" id="courses" name="about" data-about-button="courses">
+                      </div>
+                      <div class="about-banner__button about-banner-button">
+                        <label class="about-banner-button__label" for="mentors"></label>
+                        <div class="about-banner-button__icon">
+                          <svg width="24" height="24" aria-hidden="true">
+                            <use xlink:href="img/sprite.svg#icon-about-mentors"></use>
+                          </svg>
+                        </div>
+                        <div class="about-banner-button__text-wrapper">
+                          <h3 class="about-banner-button__title">Менторы из больших компаний</h3>
+                          <p class="about-banner-button__description">Изучение тем на&nbsp;вебинарах с&nbsp;преподавателями, наставником. После прохождения курса вы&nbsp;будете</p>
+                        </div>
+                        <input class="about-banner-button__input" type="radio" id="mentors" name="about" data-about-button="mentors">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="about-swiper__pagination swiper-pagination">
+                <button class="swiper-button swiper-button-prev" type="button" data-about-swiper-button-prev><span class="visually-hidden">Назад</span>
+                  <svg width="7" height="12" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#angle"></use>
+                  </svg>
+                </button>
+                <button class="swiper-button swiper-button-next" type="button" data-about-swiper-button-next><span class="visually-hidden">Вперёд</span>
+                  <svg width="7" height="12" aria-hidden="true">
+                    <use xlink:href="img/sprite.svg#angle"></use>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer__wrapper">
+          <div class="footer__branding">
+            <div class="container"><a class="footer__logo" href="index.html" aria-label="К началу страницы"><img src="img/svg/logo/logo-desktop-white.svg" alt="Логотип LearnHub" width="154" height="41"></a>
+              <p class="footer__copyright">© LearnHub&ensp;<span data-copyright-date>2025</span><br>Все права защищены.</p>
+            </div>
+          </div>
+          <div class="footer__additional-nav additional-nav">
+            <div class="container">
+              <div class="additional-nav__item additional-nav__item--categories">
+                <h2 class="additional-nav__list-title">Категории</h2>
+                <ul class="additional-nav__list">
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Дизайн</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Программирование</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Маркетинг</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Менеджмент</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Аналитика</a></li>
+                </ul>
+              </div>
+              <div class="additional-nav__item additional-nav__item--popular">
+                <h2 class="additional-nav__list-title">Популярные направления</h2>
+                <ul class="additional-nav__list">
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Веб-разработка</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Java-разработка</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Python-разработка</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">SMM-продвижение</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Графический дизайн</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Дизайн интерьеров</a></li>
+                </ul>
+              </div>
+              <div class="additional-nav__item additional-nav__item--common">
+                <h2 class="additional-nav__list-title">Общая информация</h2>
+                <ul class="additional-nav__list">
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">О проекте</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Политика конфиденциальности</a></li>
+                  <li class="additional-nav__list-item"><a class="additional-nav__list-link" href="#">Политика конфиденциальности</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="js/vendor.min.js"></script>
+    <script src="js/main.min.js"></script>
+  </body>
+</html>

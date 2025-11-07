@@ -1,0 +1,224 @@
+.submenu-nav {
+  cursor: pointer;
+  position: relative;
+
+  &::after {
+    pointer-events: none;
+    content: "";
+
+    position: absolute;
+    top: 50%;
+    right: -50px;
+    transform: translateY(-50%);
+
+    display: block;
+
+    width: 1px;
+    height: 30px;
+
+    background-color: #ececec;
+  }
+
+  &__list {
+    position: absolute;
+    z-index: 10;
+    top: 100%;
+    left: -10px;
+
+    overflow-y: auto;
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+
+    width: calc(100% + 58px);
+    max-height: calc(100vh - 200px);
+    margin: 0;
+    padding: 10px 20px 10px 10px;
+    border-radius: 0 0 20px 20px;
+
+    list-style: none;
+
+    background-color: $color-default-white;
+  }
+
+  &__title {
+    display: block;
+    padding: 11px 34px 11px 0;
+    transition: color $trans-default;
+
+    &::before {
+      content: "";
+
+      position: absolute;
+      top: 20px;
+      right: 0;
+      transform: scale(-1, -1);
+
+      display: block;
+
+      width: 0;
+      height: 0;
+      border-color: transparent transparent currentColor transparent;
+      border-style: solid;
+      border-width: 0 5px 7px 5px;
+
+      transition: transform $trans-default;
+    }
+  }
+
+  &__link {
+    display: block;
+
+    padding: 10px 0;
+
+    font-size: 14px;
+    line-height: 22px;
+    color: #454545;
+
+    transition: color $trans-default;
+
+    &:hover {
+      color: $color-accent-main;
+    }
+  }
+
+  &:hover {
+    color: $color-accent-main;
+
+    @include vp-1024 {
+      .submenu-nav__title {
+        &::before {
+          transform: none;
+        }
+      }
+
+      .submenu-nav__list {
+        display: flex;
+      }
+    }
+  }
+
+  &.is-active {
+    @include vp-1023 {
+      color: $color-accent-main;
+
+      .submenu-nav__title {
+        &::before {
+          transform: none;
+        }
+      }
+    }
+
+    .submenu-nav__list {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    @include vp-767 {
+      .submenu-nav__list {
+        gap: 12px;
+      }
+    }
+
+    @include vp-374 {
+      .submenu-nav__list {
+        gap: 8px;
+      }
+    }
+  }
+
+  @include vp-1439 {
+    &::after {
+      right: -36px;
+    }
+
+    &__list {
+      width: calc(100% + 48px);
+    }
+  }
+
+  @include vp-1279 {
+    &::after {
+      right: -25px;
+    }
+
+    &__title {
+      padding: 11px 30px 11px 0;
+    }
+
+    &__list {
+      width: calc(100% + 38px);
+    }
+
+    &__link {
+      font-size: 12px;
+      line-height: 20px;
+    }
+  }
+
+  @include vp-1023 {
+    font-size: 18px;
+    line-height: 26px;
+
+    &::after {
+      top: auto;
+      right: 0;
+      bottom: 0;
+      left: -20px;
+
+      width: 100vw;
+      min-width: 320px;
+      height: 1px;
+    }
+
+    &__title {
+      padding: 23px 15px 23px 0;
+
+      &::before {
+        top: 30px;
+      }
+    }
+
+    &__list {
+      position: static;
+
+      overflow-y: visible;
+
+      width: auto;
+      max-height: none;
+      padding: 0 0 37px;
+    }
+
+    &__link {
+      font-size: 14px;
+      line-height: 22px;
+    }
+  }
+
+  @include vp-767 {
+    font-size: 16px;
+    line-height: 24px;
+
+    &__link {
+      font-size: 12px;
+      line-height: 20px;
+    }
+  }
+
+  @include vp-374 {
+    font-size: 14px;
+    line-height: 22px;
+
+    &__link {
+      font-size: 10px;
+      line-height: 18px;
+    }
+  }
+}
+
+.submenu-nav:last-child {
+  &::after {
+    content: none;
+  }
+}

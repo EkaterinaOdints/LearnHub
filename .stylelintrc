@@ -1,0 +1,39 @@
+{
+  "extends": [
+    "stylelint-config-htmlacademy",
+    "stylelint-config-clean-order"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "**/*.scss"
+      ],
+      "customSyntax": "postcss-scss"
+    }
+  ],
+  "plugins": [
+    "stylelint-order"
+  ],
+  "rules": {
+    "declaration-no-important": true,
+    "indentation": [
+      2,
+      {
+        "ignore": [
+          "inside-parens"
+        ]
+      }
+    ],
+    "max-nesting-depth": [
+      4,
+      {
+        "ignoreAtRules": [
+          "media",
+          "include"
+        ]
+      }
+    ],
+    "function-no-unknown": null,
+    "at-rule-no-unknown": null
+  }
+}

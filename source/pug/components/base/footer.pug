@@ -1,0 +1,98 @@
+mixin footer(footerMods)
+  -
+    const footerData = [
+      {
+        id: "categories",
+        title: "Категории",
+        links: [
+          {
+            text: "Дизайн",
+            url: "#",
+          },
+          {
+            text: "Программирование",
+            url: "#",
+          },
+          {
+            text: "Маркетинг",
+            url: "#",
+          },
+          {
+            text: "Менеджмент",
+            url: "#",
+          },
+          {
+            text: "Аналитика",
+            url: "#",
+          },
+        ],
+      },
+      {
+        id: "popular",
+        title: "Популярные направления",
+        links: [
+          {
+            text: "Веб-разработка",
+            url: "#",
+          },
+          {
+            text: "Java-разработка",
+            url: "#",
+          },
+          {
+            text: "Python-разработка",
+            url: "#",
+          },
+          {
+            text: "SMM-продвижение",
+            url: "#",
+          },
+          {
+            text: "Графический дизайн",
+            url: "#",
+          },
+          {
+            text: "Дизайн интерьеров",
+            url: "#",
+          },
+        ],
+      },
+      {
+        id: "common",
+        title: "Общая информация",
+        links: [
+          {
+            text: "О проекте",
+            url: "#",
+          },
+          {
+            text: "Политика конфиденциальности",
+            url: "#",
+          },
+          {
+            text: "Политика конфиденциальности",
+            url: "#",
+          },
+        ],
+      },
+    ]
+
+  footer.footer(class=footerMods)
+    .footer__wrapper
+      .footer__branding
+        .container
+          a.footer__logo(href="index.html", aria-label="К началу страницы")
+            img(src="img/svg/logo/logo-desktop-white.svg", alt="Логотип LearnHub", width="154", height="41")
+          p.footer__copyright © LearnHub&ensp;
+            span(data-copyright-date) 2025
+            |#[br]Все права защищены.
+      .footer__additional-nav.additional-nav
+        .container
+          each item in footerData
+            - const className = `additional-nav__item additional-nav__item--${item.id}`
+              div(class=className)
+                h2.additional-nav__list-title #{item.title}
+                ul.additional-nav__list
+                  each link in item.links
+                    li.additional-nav__list-item
+                      a.additional-nav__list-link(href=link.url) #{link.text}

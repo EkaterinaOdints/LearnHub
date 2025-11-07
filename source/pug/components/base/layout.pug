@@ -1,0 +1,36 @@
+doctype html
+
+include ../components
+
+block variables
+
+html(lang="ru")
+  head
+    title= title
+    meta(charset="utf-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    meta(http-equiv="X-UA-Compatible", content="ie=edge")
+    meta(name="description", content="LearnHub - все для выбора новой профессии в одном месте")
+    link(rel="icon", type="image/png", href="/favicon/favicon-96x96.png", sizes="96x96")
+    link(rel="icon", type="image/svg+xml", href="/favicon/favicon.svg")
+    link(rel="shortcut icon", href="/favicon/favicon.ico")
+    link(rel="apple-touch-icon", sizes="180x180", href="/favicon/apple-touch-icon.png")
+    link(rel="preload", href="fonts/inter-400.woff2", as="font", crossorigin="anonymous")
+    link(rel="preload", href="fonts/inter-500.woff2", as="font", crossorigin="anonymous")
+    link(rel="preload", href="fonts/inter-600.woff2", as="font", crossorigin="anonymous")
+    link(rel="preload", href="fonts/inter-700.woff2", as="font", crossorigin="anonymous")
+    link(rel="preload", href="fonts/inter-800.woff2", as="font", crossorigin="anonymous")
+    link(rel="stylesheet", href="css/style.min.css")
+
+  body
+    .wrapper(class=wrapperMods)
+      if (hasHeader)
+        +header(headerMods, currentUrl)
+
+      block main
+
+      if (hasFooter)
+        +footer(footerMods)
+
+    script(src="js/vendor.min.js")
+    script(src="js/main.min.js")

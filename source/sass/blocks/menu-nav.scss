@@ -1,0 +1,83 @@
+.menu-nav {
+  background-color: $color-default-white;
+
+  .container {
+    padding: 36px 60px;
+  }
+
+  &__wrapper {
+    background-color: $color-default-white;
+  }
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 49px;
+    column-gap: 98px;
+
+    margin: 0;
+    padding: 0;
+
+    font-weight: 500;
+    color: #bababa;
+    list-style: none;
+  }
+
+  &__toggle {
+    display: none;
+  }
+
+  @include vp-1439 {
+    .container {
+      padding: 30px 0;
+    }
+
+    &__list {
+      column-gap: 70px;
+      justify-content: center;
+    }
+  }
+
+  @include vp-1279 {
+    &__list {
+      column-gap: 49px;
+    }
+  }
+
+  @include vp-1023 {
+    .container {
+      padding: 0;
+    }
+
+    &__wrapper {
+      position: absolute;
+      z-index: 10;
+      top: 100%;
+      left: 0;
+
+      display: none;
+
+      width: 100%;
+      padding: 26px 20px 48px;
+      border-radius: 0 0 30px 30px;
+    }
+
+    &__list {
+      flex-direction: column;
+      row-gap: 0;
+    }
+
+    &__toggle {
+      display: inline-flex;
+      order: 1;
+    }
+  }
+
+  @include vp-374 {
+    background-color: transparent;
+
+    &__toggle {
+      margin-right: -10px;
+    }
+  }
+}

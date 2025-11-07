@@ -1,0 +1,202 @@
+
+
+mixin categories()
+  -
+    const categories = [
+      {
+        title: "Дизайн",
+        id: "design",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Web-дизайн",
+            second: "Дизайн интерьеров",
+          },
+          {
+            first: "3D-моделирование",
+            second: "Motion-дизайн",
+          },
+          {
+            first: "Графический дизайн",
+            second: "3D-анимация",
+          },
+          {
+            first: "UX/UI дизайн",
+            second: "ArchiCAD",
+          },
+          {
+            first: "Геймдизайн",
+            second: "Adobe After Effects",
+          },
+        ]
+      },
+      {
+        title: "Программирование",
+        id: "programming",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Web-разработка",
+            second: "DevOps",
+          },
+          {
+            first: "JavaScript-разработка",
+            second: "ReactJS",
+          },
+          {
+            first: "Мобильная разработка",
+            second: "GIT",
+          },
+          {
+            first: "Системное администрирование",
+          },
+          {
+            first: "Верстка на HTML/CSS",
+            second: "Unity",
+          },
+        ]
+      },
+      {
+        title: "Менеджмент",
+        id: "management",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Product-менеджмент",
+            second: "Личностный рост",
+          },
+          {
+            first: "Управление разработкой и IT",
+            second: "AGile",
+          },
+          {
+            first: "Бренд-менеджмент",
+            second: "Запуск стартапов",
+          },
+          {
+            first: "Финансовая аналитика",
+            second: "Бухгалтерия",
+          },
+          {
+            first: "Управление в SMM",
+            second: "IT-рекрутмент",
+          },
+        ]
+      },
+      {
+        title: "Аналитика",
+        id: "analytics",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Data Science",
+            second: "Продуктовая аналитика",
+          },
+          {
+            first: "Web-аналитика",
+            second: "Системная аналитика",
+          },
+          {
+            first: "Бизнес-аналитика",
+            second: "Аналитика на R",
+          },
+          {
+            first: "Работа с Excel и Google таблицами",
+          },
+          {
+            first: "Машинное обучение",
+            second: "Нейронные сети",
+          },
+        ]
+      },
+      {
+        title: "Маркетинг",
+        id: "marketing",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Web-аналитика",
+            second: "SMM-продвижение",
+          },
+          {
+            first: "Интернет-маркетинг",
+            second: "PR-менеджмент",
+          },
+          {
+            first: "SEO-продвижение",
+            second: "Копирайтинг",
+          },
+          {
+            first: "Контент-маркетинг",
+            second: "SERM и репутация",
+          },
+          {
+            first: "Маркетинговая аналитика",
+            second: "Google Ads",
+          },
+        ]
+      },
+      {
+        title: "Финансы",
+        id: "finance",
+        href: "#",
+        wordsInLine: [
+          {
+            first: "Web-аналитика",
+            second: "SMM-продвижение",
+          },
+          {
+            first: "Интернет-маркетинг",
+            second: "PR-менеджмент",
+          },
+          {
+            first: "SEO-продвижение",
+            second: "Копирайтинг",
+          },
+          {
+            first: "Контент-маркетинг",
+            second: "SERM и репутация",
+          },
+          {
+            first: "Маркетинговая аналитика",
+            second: "Google Ads",
+          },
+        ]
+      },
+    ]
+
+  section.categories
+    .categories__background-image
+      picture
+        source(media="(min-width: 768px)", srcset="img/background/gradient-desktop.webp 1x, img/background/gradient-desktop@2x.webp  2x", type="image/webp", width="1920", height="1426")
+        source(media="(min-width: 768px)", srcset="img/background/gradient-desktop.png 1x, img/background/gradient-desktop@2x.png 2x", type="image/png", width="1920", height="1426")
+        source(srcset="img/background/gradient-mobile.webp 1x, img/background/gradient-mobile@2x.webp 2x", type="image/webp", width="320", height="569")
+        img(src="img/background/gradient-mobile.png", srcset="img/background/gradient-mobile@2x.png 2x", alt="", width="320", height="569")
+    .container
+      h2.categories__title.title Выберите направление
+      .categories__wrapper
+        .categories-swiper(data-categories-swiper)
+          .categories-swiper__wrapper.categories-swiper-wrapper-js
+            each card in categories
+              - const className = `categories-swiper__slide categories-swiper-slide-js category-card category-card--${card.id}`
+                div(class=className)
+                  .category-card__title-wrapper
+                    .category-card__icon
+                      - const iconName = `icon-${card.id}`
+                        +icon(iconName, 60, 60)
+                    h3.category-card__title #{card.title}
+                  ul.category-card__list
+                    each line in card.wordsInLine
+                      li.category-card__list-item
+                        span.category-card__list-text #{line.first}
+                        if line.second
+                          span.category-card__list-icon
+                            +icon("list-star", 15, 15)
+                          span.category-card__list-text #{line.second}
+      .categories-swiper__pagination.swiper-pagination
+        button.swiper-button.swiper-button-prev(type="button", data-categories-swiper-button-prev)
+          span.visually-hidden Назад
+          +icon('angle', 7, 12)
+        button.swiper-button.swiper-button-next(type="button", data-categories-swiper-button-next)
+          span.visually-hidden Вперёд
+          +icon('angle', 7, 12)
